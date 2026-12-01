@@ -16,11 +16,6 @@ An AI-powered travel assistant built using **Flowise AI** that helps users disco
 ### Flowise Workflow
 ![image alt](https://github.com/pranithamahib/AI-Travel-Recommendation-Chatbot/blob/e6122ce7fec51936bc3cc48be112130ef923db6a/Screenshots/Flowise%20Workflow.png)
 
-## 🚀 Live Demo
-
-🔗 Try the chatbot here:
-
-https://cloud.flowiseai.com/chatbot/7077b746-2ec6-4637-ba2d-fa1a848feb9e
 
 ✨ Features
 
